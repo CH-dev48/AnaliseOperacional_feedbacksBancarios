@@ -1,0 +1,1 @@
+# AnaliseOperacional_feedbacksBancarios
